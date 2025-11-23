@@ -93,7 +93,7 @@ export default function App() {
   }
 
   const [editing, setEditing] = useState<Ticket | null>(null);
-  const [view, setView] = useState<'board' | 'dashboard'>('board')
+  const [view, setView] = useState<"board" | "dashboard">("board");
 
   function openEditor(t: Ticket) {
     setEditing(t);
@@ -115,9 +115,29 @@ export default function App() {
     <div className="app">
       <header>
         <h1>ReqFlow</h1>
-        <nav style={{ display: 'flex', gap: 12, alignItems: 'center' }}>
-          <button onClick={() => setView('board')} style={{ background: 'transparent', border: 0, color: 'inherit', cursor: 'pointer' }}>Board</button>
-          <button onClick={() => setView('dashboard')} style={{ background: 'transparent', border: 0, color: 'inherit', cursor: 'pointer' }}>Dashboard</button>
+        <nav style={{ display: "flex", gap: 12, alignItems: "center" }}>
+          <button
+            onClick={() => setView("board")}
+            style={{
+              background: "transparent",
+              border: 0,
+              color: "inherit",
+              cursor: "pointer",
+            }}
+          >
+            Board
+          </button>
+          <button
+            onClick={() => setView("dashboard")}
+            style={{
+              background: "transparent",
+              border: 0,
+              color: "inherit",
+              cursor: "pointer",
+            }}
+          >
+            Dashboard
+          </button>
         </nav>
         <div className="header-controls">
           <label>
@@ -140,7 +160,7 @@ export default function App() {
           </div>
         </section>
         <section className="right">
-          {view === 'board' ? (
+          {view === "board" ? (
             <KanbanBoard
               tickets={tickets}
               columns={columns}
