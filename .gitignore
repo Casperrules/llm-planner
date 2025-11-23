@@ -1,0 +1,40 @@
+# dependencies
+/node_modules/
+
+# build output
+/dist/
+
+# local env files
+.env
+.env.*
+
+# logs
+npm-debug.log*
+ yarn-debug.log*
+ yarn-error.log*
+ pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories and files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Misc
+.cache/
+/parcel-cache/
+.vite/
+coverage/
+*.tgz
+*.log
+
+# lock files (optional to ignore - keep if you want to lock deps)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+node_modules/
+.env.example
